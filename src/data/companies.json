@@ -1,0 +1,273 @@
+[
+  {
+    "id": 1,
+    "name": "Amaravati Tech Solutions",
+    "industry": "Technology",
+    "location": "Vijayawada, Andhra Pradesh",
+    "foundedYear": 2014,
+    "employees": 240,
+    "revenueMillions": "58.3 M"
+  },
+  {
+    "id": 2,
+    "name": "Hydera Logistics",
+    "industry": "Logistics",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2008,
+    "employees": 620,
+    "revenueMillions": "190.5 M"
+  },
+  {
+    "id": 3,
+    "name": "Viswa BioLabs",
+    "industry": "Healthcare",
+    "location": "Visakhapatnam, Andhra Pradesh",
+    "foundedYear": 2012,
+    "employees": 310,
+    "revenueMillions": "122.8 M"
+  },
+  {
+    "id": 4,
+    "name": "Charan Finance Group",
+    "industry": "Finance",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2016,
+    "employees": 140,
+    "revenueMillions": "68.9 M"
+  },
+  {
+    "id": 5,
+    "name": "Rayalaseema Energy Systems",
+    "industry": "Energy",
+    "location": "Kurnool, Andhra Pradesh",
+    "foundedYear": 2010,
+    "employees": 480,
+    "revenueMillions": "420.3 M"
+  },
+  {
+    "id": 6,
+    "name": "Oceanic Robotics India",
+    "industry": "Manufacturing",
+    "location": "Visakhapatnam, Andhra Pradesh",
+    "foundedYear": 2019,
+    "employees": 120,
+    "revenueMillions": "38.5 M"
+  },
+  {
+    "id": 7,
+    "name": "SouthMart Retail",
+    "industry": "Retail",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2001,
+    "employees": 2800,
+    "revenueMillions": "760.4 M"
+  },
+  {
+    "id": 8,
+    "name": "AeroTel Systems",
+    "industry": "Aerospace",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2007,
+    "employees": 970,
+    "revenueMillions": "510.6 M"
+  },
+  {
+    "id": 9,
+    "name": "Coastal Foods",
+    "industry": "Food & Beverage",
+    "location": "Nellore, Andhra Pradesh",
+    "foundedYear": 2011,
+    "employees": 420,
+    "revenueMillions": "132.4 M"
+  },
+  {
+    "id": 10,
+    "name": "SecureSpan Technologies",
+    "industry": "Cybersecurity",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2018,
+    "employees": 210,
+    "revenueMillions": "82.9 M"
+  },
+  {
+    "id": 11,
+    "name": "GreenRide Mobility",
+    "industry": "Transportation",
+    "location": "Vijayawada, Andhra Pradesh",
+    "foundedYear": 2014,
+    "employees": 620,
+    "revenueMillions": "208.7 M"
+  },
+  {
+    "id": 12,
+    "name": "Andhra Insurance Services",
+    "industry": "Insurance",
+    "location": "Guntur, Andhra Pradesh",
+    "foundedYear": 2006,
+    "employees": 450,
+    "revenueMillions": "370.5 M"
+  },
+  {
+    "id": 13,
+    "name": "Telugu Media Works",
+    "industry": "Media",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2015,
+    "employees": 190,
+    "revenueMillions": "118.4 M"
+  },
+  {
+    "id": 14,
+    "name": "Sri Infra Projects",
+    "industry": "Construction",
+    "location": "Tirupati, Andhra Pradesh",
+    "foundedYear": 1998,
+    "employees": 960,
+    "revenueMillions": "685.2 M"
+  },
+  {
+    "id": 15,
+    "name": "CloudVeda Systems",
+    "industry": "Technology",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2010,
+    "employees": 710,
+    "revenueMillions": "345.9 M"
+  },
+  {
+    "id": 16,
+    "name": "LearnSmart Academy",
+    "industry": "Education",
+    "location": "Vizianagaram, Andhra Pradesh",
+    "foundedYear": 2013,
+    "employees": 350,
+    "revenueMillions": "92.7 M"
+  },
+  {
+    "id": 17,
+    "name": "Sai Hospitality Group",
+    "industry": "Hospitality",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2005,
+    "employees": 2100,
+    "revenueMillions": "910.6 M"
+  },
+  {
+    "id": 18,
+    "name": "PolarTech Innovations",
+    "industry": "Technology",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2018,
+    "employees": 150,
+    "revenueMillions": "60.8 M"
+  },
+  {
+    "id": 19,
+    "name": "AgroSense Farms",
+    "industry": "Agriculture",
+    "location": "Anantapur, Andhra Pradesh",
+    "foundedYear": 2012,
+    "employees": 270,
+    "revenueMillions": "84.3 M"
+  },
+  {
+    "id": 20,
+    "name": "Sunrise Studios",
+    "industry": "Media",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2008,
+    "employees": 380,
+    "revenueMillions": "170.1 M"
+  },
+  {
+    "id": 21,
+    "name": "Deccan Bank",
+    "industry": "Finance",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2017,
+    "employees": 520,
+    "revenueMillions": "255.4 M"
+  },
+  {
+    "id": 22,
+    "name": "SolarWave Energy",
+    "industry": "Energy",
+    "location": "Kadapa, Andhra Pradesh",
+    "foundedYear": 2010,
+    "employees": 610,
+    "revenueMillions": "310.8 M"
+  },
+  {
+    "id": 23,
+    "name": "MedWear Devices",
+    "industry": "Healthcare",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2019,
+    "employees": 120,
+    "revenueMillions": "49.6 M"
+  },
+  {
+    "id": 24,
+    "name": "UrbanSpace Realty",
+    "industry": "Real Estate",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2002,
+    "employees": 890,
+    "revenueMillions": "395.4 M"
+  },
+  {
+    "id": 25,
+    "name": "HillTop Outdoors",
+    "industry": "Retail",
+    "location": "Vijayawada, Andhra Pradesh",
+    "foundedYear": 2000,
+    "employees": 520,
+    "revenueMillions": "198.6 M"
+  },
+  {
+    "id": 26,
+    "name": "SkyLink Satellites",
+    "industry": "Aerospace",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2014,
+    "employees": 310,
+    "revenueMillions": "142.2 M"
+  },
+  {
+    "id": 27,
+    "name": "Krishna Waterworks",
+    "industry": "Utilities",
+    "location": "Vijayawada, Andhra Pradesh",
+    "foundedYear": 1996,
+    "employees": 740,
+    "revenueMillions": "510.5 M"
+  },
+  {
+    "id": 28,
+    "name": "CyberWall Solutions",
+    "industry": "Cybersecurity",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 2015,
+    "employees": 190,
+    "revenueMillions": "92.4 M"
+  },
+  {
+    "id": 29,
+    "name": "NavaBharat Pharma",
+    "industry": "Healthcare",
+    "location": "Hyderabad, Telangana",
+    "foundedYear": 1993,
+    "employees": 5100,
+    "revenueMillions": "2.3 B"
+  },
+  {
+    "id": 30,
+    "name": "Andhra Precision Works",
+    "industry": "Manufacturing",
+    "location": "Visakhapatnam, Andhra Pradesh",
+    "foundedYear": 1989,
+    "employees": 1750,
+    "revenueMillions": "950.8 M"
+  }
+]
+
